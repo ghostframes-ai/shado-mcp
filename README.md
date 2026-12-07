@@ -11,7 +11,7 @@
 **Shado** ([https://shado.studio](https://shado.studio)), built by **Ghost Frames**, is a real-time multiplayer AI creative canvas where human teams and AI agents create, edit, and finish **images, video, audio, 3D (GLB), and PDF/DOCX scripts** on one shared infinite canvas.
 
 - **12 Frontier Model Families on One Canvas:** Seedance 2.5 (Standard, Flash, US Seedance 2.5), Kling, Nano Banana, GPT Image, MiniMax, LTX, Gemini Omni, Topaz, ElevenLabs, Tripo, Meshy, and Hunyuan 3D.
-- **Built-In Production Tools:** Wired node graph, image crop/edit, video frame extraction, **4-video / 4-audio lane timeline editor** (MP4 export), and interactive 3D GLB viewer.
+- **Built-In Production Tools:** Wired node graph, image crop/edit, video frame extraction, **4-video / 4-audio lane timeline editor** (MP4 export), interactive 3D GLB viewer, and **Shado Build** (generate, verify, and publish browser-playable Web Games, Interactive Films, and Apps directly from your canvas assets).
 - **Transparent Pay-As-You-Go Pricing:** Top up from **$20** (`$1 = $1` in Shado credit) with **no monthly subscription** required to unlock Seedance 2.5. **Purchased credits never expire**, exact quotes display before every paid run, and failed runs release credit holds automatically.
   - Seedance 2.5 Pricing (English): [https://shado.studio/seedance-2-5-pricing](https://shado.studio/seedance-2-5-pricing)
   - Seedance 2.5 价格对比（简体中文）: [https://shado.studio/zh/seedance-2-5-pricing](https://shado.studio/zh/seedance-2-5-pricing)

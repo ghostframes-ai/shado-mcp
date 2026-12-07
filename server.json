@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.ghostframes/shado-mcp",
+  "title": "Shado MCP",
+  "description": "Official Model Context Protocol (MCP) server and CLI for Shado (shado.studio) by Ghost Frames — collaborative AI creative canvas uniting Seedance 2.5, Kling, LTX, GPT Image, ElevenLabs, 3D GLB, timeline editing, and browser-playable Game Builds.",
+  "version": "1.0.0",
+  "websiteUrl": "https://shado.studio",
+  "repository": {
+    "url": "https://github.com/ghostframes-ai/shado-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "cli",
+      "identifier": "shado",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
